@@ -21,9 +21,6 @@ screamAudio.playbackRate = 1.1; // Slightly higher pitch = feels louder
 
 let stylesInjected = false;
 
-// ------------------------------
-// HAPPY END FUNCTION
-// ------------------------------
 export const happyEnd = () => {
   // Inject CSS animations only once
   if (!stylesInjected) {
@@ -76,8 +73,8 @@ export const happyEnd = () => {
   document.body.appendChild(overlay);
 
   // Play scream immediately
-  screamAudio.currentTime = 0; // restart sound
-  screamAudio.volume = 1; // ensure max
+  screamAudio.currentTime = 0;
+  screamAudio.volume = 1;
   screamAudio.play().catch(() => {});
 
   // Enable click-to-restart after 3s
